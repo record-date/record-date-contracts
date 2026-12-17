@@ -1,0 +1,98 @@
+{
+  "actions": [
+    {
+      "name": "zero nonce",
+      "contract": "CADQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQP5KR",
+      "issuer": "GAAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQDZ7H",
+      "nonce": "0",
+      "actionId": "5367890891032715669"
+    },
+    {
+      "name": "large nonce",
+      "contract": "CAEQSCIJBEEQSCIJBEEQSCIJBEEQSCIJBEEQSCIJBEEQSCIJBEEQTD2L",
+      "issuer": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+      "nonce": "18446744073709551615",
+      "actionId": "11264222459610535627"
+    }
+  ],
+  "leaves": [
+    {
+      "name": "account holder",
+      "holder": "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF",
+      "net": "10000000",
+      "withholding": "1500000",
+      "actionId": "7",
+      "leafHash": "555e23802f164ddffe874c94d09d782f9317168459958edc952715e434a2559d"
+    },
+    {
+      "name": "contract holder",
+      "holder": "CADQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQP5KR",
+      "net": "1",
+      "withholding": "0",
+      "actionId": "0",
+      "leafHash": "ded8c308ac297c329399b3b1340da9567778e9350e0c5a683bf3b5b26dedb351"
+    },
+    {
+      "name": "amounts above 64 bits",
+      "holder": "GABQGAYDAMBQGAYDAMBQGAYDAMBQGAYDAMBQGAYDAMBQGAYDAMBQHGPC",
+      "net": "1267650600228229401496703205381",
+      "withholding": "18446744073709551616",
+      "actionId": "18446744073709551615",
+      "leafHash": "3c71ef66cf925c128cb100f9ed1bdcf68bff448263a0ee09331c3017bbe04791"
+    }
+  ],
+  "tree": {
+    "actionId": "5367890891032715669",
+    "root": "69c0aebce453e3e641b26725242a0d9961356ff0c24d3b8aa42c31f8093e839a",
+    "entries": [
+      {
+        "holder": "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF",
+        "net": "500",
+        "withholding": "50",
+        "proof": [
+          "88a5b26b0d4491ed2fbcca1300c1179f7db707bc532ddf39205e77687685232e",
+          "d13b9347cc3a783c6954ef4e842b74836b6831e8e3d2451ae610f6e56bf7d913",
+          "2ef884f5b3a1f65ee9b9f284e8583df1da213e759268ed04dd7c066d9accd05c"
+        ]
+      },
+      {
+        "holder": "GAAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQDZ7H",
+        "net": "1000",
+        "withholding": "0",
+        "proof": [
+          "2c8bd0ccb7bb039165c6d9d914ca973d6d7b5bde028e3b63e9dd4ffe2637bc36",
+          "d13b9347cc3a783c6954ef4e842b74836b6831e8e3d2451ae610f6e56bf7d913",
+          "2ef884f5b3a1f65ee9b9f284e8583df1da213e759268ed04dd7c066d9accd05c"
+        ]
+      },
+      {
+        "holder": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "net": "0",
+        "withholding": "25",
+        "proof": [
+          "0765c2d3fc497ba7908dfdbbc908aa276cf575d3f413cb9e6ee4d93d52f45606",
+          "8c52c52126e9e1c87dbc6a3348d5c4c4b910ee6aab71f4bd90525577a9c9d8bf",
+          "2ef884f5b3a1f65ee9b9f284e8583df1da213e759268ed04dd7c066d9accd05c"
+        ]
+      },
+      {
+        "holder": "CADQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQP5KR",
+        "net": "7",
+        "withholding": "3",
+        "proof": [
+          "3519c3c571e4a064d4df030840829af113d4547c5fd25a87bdce2b8864af2620",
+          "8c52c52126e9e1c87dbc6a3348d5c4c4b910ee6aab71f4bd90525577a9c9d8bf",
+          "2ef884f5b3a1f65ee9b9f284e8583df1da213e759268ed04dd7c066d9accd05c"
+        ]
+      },
+      {
+        "holder": "CAEQSCIJBEEQSCIJBEEQSCIJBEEQSCIJBEEQSCIJBEEQSCIJBEEQTD2L",
+        "net": "123456789",
+        "withholding": "1",
+        "proof": [
+          "70afd808757e58dd6e562d00ddc84406d1051f323fe05760e1608f2314fc5a37"
+        ]
+      }
+    ]
+  }
+}

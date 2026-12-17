@@ -1,0 +1,20 @@
+[package]
+name = "record-date-distribution"
+description = "Merkle-claim distribution contract for dividends, coupons and redemptions on Stellar"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+serde_json = { workspace = true }
