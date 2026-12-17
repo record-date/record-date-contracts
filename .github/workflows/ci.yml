@@ -1,0 +1,31 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+          targets: wasm32v1-none
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        run: cargo fmt --all --check
+      - name: Lint
+        run: cargo clippy --locked --all-targets -- -D warnings
+      - name: Unit tests
+        run: cargo test --locked
+      # soroban-sdk 30 builds contract Wasm only through stellar-cli 30 or later.
+      - uses: stellar/stellar-cli@v30.0.1
+      - name: Build Wasm
+        run: stellar contract build
+      - name: Wasm test (resource limits)
+        run: cargo test --locked --release -p record-date-distribution --test wasm -- --ignored --nocapture
